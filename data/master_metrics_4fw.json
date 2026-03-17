@@ -1,0 +1,94 @@
+{
+  "STM32": {
+    "leaky": {
+      "cohens_d": 14.7683,
+      "mi_bits": 1.0,
+      "clf_acc": 1.0,
+      "mean_0": 159.987,
+      "mean_1": 166.991,
+      "std_0": 0.468,
+      "std_1": 0.48
+    },
+    "padded": {
+      "cohens_d": 0.0329,
+      "mi_bits": 0.0227,
+      "clf_acc": 0.5242,
+      "mean_0": 166.962,
+      "mean_1": 166.978,
+      "std_0": 0.5,
+      "std_1": 0.482
+    }
+  },
+  "Cirq": {
+    "leaky": {
+      "cohens_d": 29.316,
+      "mi_bits": 1.0,
+      "clf_acc": 1.0,
+      "mean_0": 160.021,
+      "mean_1": 174.017,
+      "std_0": 0.49,
+      "std_1": 0.463
+    },
+    "padded": {
+      "cohens_d": 0.0257,
+      "mi_bits": 0.0301,
+      "clf_acc": 0.5158,
+      "mean_0": 173.985,
+      "mean_1": 173.997,
+      "std_0": 0.473,
+      "std_1": 0.488
+    }
+  },
+  "Qiskit": {
+    "leaky": {
+      "cohens_d": 28.7652,
+      "mi_bits": 1.0,
+      "clf_acc": 1.0,
+      "mean_0": 159.996,
+      "mean_1": 174.027,
+      "std_0": 0.479,
+      "std_1": 0.495
+    },
+    "padded": {
+      "cohens_d": 0.0206,
+      "mi_bits": 0.0206,
+      "clf_acc": 0.5092,
+      "mean_0": 174.018,
+      "mean_1": 174.008,
+      "std_0": 0.495,
+      "std_1": 0.477
+    }
+  },
+  "PennyLane": {
+    "leaky": {
+      "cohens_d": 29.7179,
+      "mi_bits": 1.0,
+      "clf_acc": 1.0,
+      "mean_0": 159.957,
+      "mean_1": 174.004,
+      "std_0": 0.467,
+      "std_1": 0.477
+    },
+    "padded": {
+      "cohens_d": 0.0859,
+      "mi_bits": 0.0368,
+      "clf_acc": 0.5117,
+      "mean_0": 174.004,
+      "mean_1": 173.962,
+      "std_0": 0.491,
+      "std_1": 0.497
+    }
+  },
+  "_meta": {
+    "N_traces": 1200,
+    "jitter_us": 0.481,
+    "secret_delay_us": 7.0,
+    "clk_mhz": 100,
+    "frameworks": [
+      "STM32",
+      "Cirq",
+      "Qiskit",
+      "PennyLane"
+    ]
+  }
+}
